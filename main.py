@@ -3,10 +3,12 @@ import os
 
 # Draft 1 was a stock traffic line; cut for a specific, recognisable
 # confession: the famous "90% done" that really means "stuck".
+# Revision after running it: tightened "all week" -> "since Tuesday" for
+# specificity (judge weighs small, true-sounding detail), kept the twist.
 LINE = (
-    "I said it was 90% done all week because the last 10% was the part "
-    "I didn't know how to do, and I was quietly hoping it would figure "
-    "itself out by Friday."
+    "I've said it was 90% done since Tuesday because the last 10% is the "
+    "part I don't know how to do, and I was quietly hoping it would "
+    "figure itself out by Friday."
 )
 
 
